@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shahid | Aircond Technician</title>
+<meta name="description" content="Shahid: aircond repair, electrical repair and graphic design.">
+<style>
+  :root {
+    --bg: #0d0d0e;
+    --surface: #161617;
+    --surface-2: #1e1e20;
+    --line: #2a2a2d;
+    --text: #ececea;
+    --muted: #9a9a9f;
+    --accent: #8fd3e8;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .wrap { width: min(1040px, 100% - 2.5rem); margin-inline: auto; }
+
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 0; }
+  nav .mark { font-family: var(--serif); font-size: 1.2rem; text-decoration: none; }
+  nav ul { display: flex; gap: 1.5rem; list-style: none; }
+  nav ul a { color: var(--muted); text-decoration: none; font-size: .95rem; }
+  nav ul a:hover { color: var(--accent); }
+
+  .hero { padding: 4.5rem 0 5.5rem; border-bottom: 1px solid var(--line); }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(3.4rem, 13vw, 7rem); line-height: .98; letter-spacing: -.03em; }
+  .role { margin-top: 1.2rem; font-size: 1.2rem; color: var(--accent); font-weight: 600; }
+  .bio { margin-top: 1.4rem; font-size: 1.1rem; color: var(--muted); max-width: 34rem; }
+  .btn { display: inline-block; margin-top: 2.2rem; padding: .85rem 1.7rem; background: var(--text); color: var(--bg); font-weight: 700; text-decoration: none; border-radius: 8px; transition: background .2s; }
+  .btn:hover { background: var(--accent); }
+
+  .services { padding: 5rem 0; }
+  h2 { font-family: var(--serif); font-size: clamp(1.8rem, 5vw, 2.4rem); letter-spacing: -.01em; }
+  .lead { margin-top: .5rem; color: var(--muted); }
+  .cards { display: grid; gap: 1.25rem; margin-top: 2.5rem; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1.8rem; }
+  .card h3 { font-family: var(--serif); font-size: 1.35rem; }
+  .card p { margin-top: .6rem; color: var(--muted); }
+
+  .contact { background: var(--surface); border-top: 1px solid var(--line); padding: 4.5rem 0; }
+  .contact p { margin-top: .5rem; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 2rem; list-style: none; }
+  .links a { display: inline-block; padding: .8rem 1.5rem; border: 1px solid var(--accent); color: var(--accent); border-radius: 8px; text-decoration: none; font-weight: 600; transition: background .2s, color .2s; }
+  .links a:hover { background: var(--accent); color: var(--bg); }
+  footer { text-align: center; color: var(--muted); padding: 1.5rem 1rem; font-size: .9rem; border-top: 1px solid var(--line); }
+
+  @media (max-width: 560px) {
+    nav ul { gap: 1rem; }
+    .hero { padding: 3rem 0 4rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="mark" href="#top">Shahid</a>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div id="top">
+      <h1>Hi, I'm Shahid.</h1>
+      <p class="role">Aircond technician</p>
+      <p class="bio">I keep your home and workplace cool with reliable aircond repair and servicing. I also handle electrical repairs and design work, so one person can solve more of your problems.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="services" id="services">
+    <div class="wrap">
+      <h2>What I do</h2>
+      <p class="lead">Three services, one point of contact.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Aircond repair</h3>
+          <p>Servicing, troubleshooting and repair to get your aircond cooling properly again.</p>
+        </article>
+        <article class="card">
+          <h3>Electrical repair</h3>
+          <p>Safe fixes for faulty wiring, switches and household electrical problems.</p>
+        </article>
+        <article class="card">
+          <h3>Graphic design</h3>
+          <p>Logos, posters and social media graphics for small businesses and personal projects.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Contact me</h2>
+      <p>Message me with what you need and I'll get back to you.</p>
+      <ul class="links">
+        <li><a href="https://instagram.com/sz.fikri94" target="_blank" rel="noopener">sz.fikri94</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; 2026 Shahid</footer>
+
+</body>
+</html>
